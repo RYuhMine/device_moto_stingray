@@ -73,8 +73,3 @@ PRODUCT_COPY_FILES += \
 
 # inherit from the non-open-source side, if present
 $(call inherit-product-if-exists, vendor/moto/stingray/stingray-vendor.mk)
-
-# inherit from the non-open-source side, if present
-$(call inherit-product-if-exists, vendor/moto/stingray/stingray-vendor.mk)"" 
-"# inherit from the non-open-source side, if present" 
-'$(call inherit-product-if-exists, vendor/moto/stingray/stingray-vendor.mk)' 
